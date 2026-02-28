@@ -1,0 +1,17 @@
+{
+  "name": "lez_spelbook_module",
+  "version": "1.0.0",
+  "description": "SPELbook Registry — browse and register LEZ programs on-chain",
+  "author": "jimmy-claw",
+  "type": "blockchain",
+  "main": "lez_spelbook_module_plugin",
+  "dependencies": [],
+  "include": ["liblez_registry_ffi.so", "liblez_registry_ffi.dylib"],
+  "ui": {
+    "component": "SpelbookView",
+    "qmlUrl": "qrc:/spelbook/SpelbookView.qml",
+    "contextProperties": ["spelbookModel", "spelbookModule"],
+    "title": "SPELbook",
+    "icon": "\u2B21"
+  }
+}

@@ -1,0 +1,10 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+  <qresource prefix="/spelbook">
+    <file>qmldir</file>
+    <file>Theme.qml</file>
+    <file>SpelbookView.qml</file>
+    <file>ProgramCard.qml</file>
+    <file>RegisterForm.qml</file>
+  </qresource>
+</RCC>

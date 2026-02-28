@@ -1,0 +1,25 @@
+name: lez_spelbook_module
+version: 1.0.0
+type: core
+category: blockchain
+description: "Browse and register LEZ programs in the on-chain SPELbook registry"
+
+dependencies: []
+
+nix_packages:
+  build: []
+  runtime: []
+
+external_libraries:
+  - name: liblez_registry_ffi
+    vendor_path: "lib"
+
+include:
+  - liblez_registry_ffi.so
+  - liblez_registry_ffi.dylib
+
+cmake:
+  extra_include_dirs:
+    - include
+  extra_sources:
+    - src/spelbook_list_model.cpp
